@@ -1,0 +1,85 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  background: #f5f6fa;
+  color: #222;
+}
+
+header {
+  background: #14213d;
+  color: white;
+  padding: 25px 60px;
+}
+
+header h1 {
+  font-size: 28px;
+}
+
+.hero {
+  text-align: center;
+  padding: 80px 20px;
+  background: white;
+}
+
+.hero h2 {
+  font-size: 38px;
+  margin-bottom: 15px;
+}
+
+.hero p {
+  color: #666;
+  font-size: 18px;
+}
+
+.cars {
+  padding: 50px;
+  text-align: center;
+}
+
+.cars h2 {
+  margin-bottom: 25px;
+}
+
+.cars {
+  padding: 50px;
+  text-align: center;
+}
+
+.cars h2 {
+  margin-bottom: 30px;
+  font-size: 30px;
+}
+
+.car-card {
+  background: white;
+  padding: 25px;
+  margin: 15px auto;
+  max-width: 350px;
+  border-radius: 12px;
+  box-shadow: 0 3px 12px rgba(0,0,0,0.08);
+}
+
+.car-card h3 {
+  font-size: 23px;
+  margin-bottom: 12px;
+}
+
+.car-card p {
+  margin: 10px 0;
+  color: #555;
+}
+
+.book-button {
+  background: #14213d;
+  color: white;
+  border: none;
+  padding: 12px 25px;
+  border-radius: 6px;
+  cursor: pointer;
+  margin-top: 15px;
+}
