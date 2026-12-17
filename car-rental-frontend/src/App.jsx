@@ -250,7 +250,6 @@ function App() {
   return (
     <div>
       <header>
-        <h1>CAR RENTAL</h1>
       </header>
 
       <section className="hero">

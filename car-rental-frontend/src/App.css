@@ -21,11 +21,7 @@ header {
   align-items: center;
 }
 
-header h1 {
-  font-size: 25px;
-  margin: 0;
-  line-height: 1;
-}
+
 
 /* HERO SECTION */
 .hero {

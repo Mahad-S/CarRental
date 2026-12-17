@@ -5,7 +5,6 @@ package com.carrental.carservice.controller;
 import com.carrental.carservice.entity.Category;
 import com.carrental.carservice.service.CategoryService;
 import org.springframework.web.bind.annotation.*;
-import java.util.scanner;
 
 
 import java.util.List;
