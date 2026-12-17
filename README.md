@@ -23,6 +23,7 @@ Kör följande kommando:
 ```bash
 docker compose up --build
 ```
+Eller kör scriptet start.bat
 
 Vänta tills Docker har byggt och startat alla tjänster.
 Kan ta några minuter först gången!
