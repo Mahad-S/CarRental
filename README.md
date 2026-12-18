@@ -40,6 +40,8 @@ http://localhost:5173
 5. Skriv in Ditt namn + datum du vill hyra bilen från och till.
 6. Nu ser du din booking under "Our Bookings".
 
+   Du kan delete, edit eller lägga till mer om du vill testa.
+
 
 
 För att avsluta Kör sedan i terminalen:
