@@ -32,13 +32,20 @@ Kan ta några minuter först gången!
 
 http://localhost:5173
 
-## Steg 4 – Stäng av projektet
-Gå tillbaka till terminalen och tryck `Ctrl + C`.
+## Steg 4 – Använd systemet
+1. Lägg till en bil (Bilmärke, model, pris, kategori 1, 2 eller 3)
+ 2. Klicka på [Add Car]
+3. Skrolla till "Our Available" under den ser du bilen du skapat.
+4. Klicka [Book Now] och skrolla längst ner i sidan!
+5. Skriv in Ditt namn + datum du vill hyra bilen från och till.
+6. Nu ser du din booking under "Our Bookings".
 
-Kör sedan:
+
+
+För att avsluta Kör sedan i terminalen:
 
 ```bash
 docker compose down
 ```
 
-**Observera:** Första uppstarten kan ta några minuter eftersom Docker behöver ladda ner och bygga projektets beroenden.
+
